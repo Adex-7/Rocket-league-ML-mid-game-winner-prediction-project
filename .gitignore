@@ -1,0 +1,22 @@
+﻿# raw/intermediate data (regeneratable, large, could contain private replay data)
+replays_raw/
+replays_json/
+features.csv
+replay_ids.json
+
+# large third-party binaries / sample replay files - not meant to be committed
+rattletrap.exe
+rattletrap
+rattletrap-*.tar.gz
+match.replay
+match_parsed.json
+sample_match.json
+files.zip
+
+# credentials
+.env
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
