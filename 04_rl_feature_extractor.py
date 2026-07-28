@@ -472,6 +472,8 @@ def extract_features(json_path, target_elapsed_seconds=150):
 
 if __name__ == "__main__":
     import sys
-    path = sys.argv[1] if len(sys.argv) > 1 else "/mnt/user-data/uploads/match_parsed.json"
-    feats = extract_features(path, target_elapsed_seconds=150)
+    if len(sys.argv) < 2:
+        print("Usage: python rl_feature_extractor.py <path_to_parsed_json>")
+        sys.exit(1)
+    feats = extract_features(sys.argv[1], target_elapsed_seconds=150)
     print(json.dumps(feats, indent=2))
