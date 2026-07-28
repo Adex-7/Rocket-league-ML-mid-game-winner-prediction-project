@@ -24,12 +24,12 @@ Similarly, when a car gets demolished, the game spawns a *brand new* actor for i
 
 ```
 .
-├── rocket-timeseries-proj.ipynb   # Data collection: fetch replay IDs, download, parse, extract features → features.csv
-├── rocket_projc.ipynb             # EDA + model training (Random Forest, GridSearchCV) on features.csv
-├── rl_feature_extractor.py        # Core feature extraction logic (parses rattletrap JSON, computes mid-game features)
-├── batch_extract.py               # Runs rl_feature_extractor.py over a folder of parsed replays, writes features.csv
+├── 01_data_collection.ipynb          # Data collection: fetch replay IDs, download, parse, extract features → features.csv
+├── 02_modeling.ipynb                 # EDA + model training (Random Forest, GridSearchCV) on features.csv
+├── 03_batch_extract.py               # Runs rl_feature_extractor.py over a folder of parsed replays, writes features.csv
+├── 04_rl_feature_extractor.py        # Core feature extraction logic (parses rattletrap JSON, computes mid-game features)
 ├── requirements.txt
-└── output*.png                    # Saved plots (EDA / feature importance / learning curve)
+└── output*.png                       # Saved plots (EDA / feature importance / learning curve)
 ```
 
 ## Setup
